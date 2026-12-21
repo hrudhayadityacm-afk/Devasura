@@ -1,0 +1,8 @@
+{
+  "name": "Remix DEVASURA: Ascent to Indra",
+  "description": "Rise through the ranks of the Devas from Marut to Indra in a 3D Three.js mythological action game. Master divine weapons, ride celestial vahanas, and overcome adaptive Asuras culminating in Tarakasura and Vritra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
